@@ -1,6 +1,6 @@
 ## Resumen 
 
-En el presente reporte, se detalla la metodologia experimental de la experiencia N°2 del laboratorio de topicos, donde se explica la conexión de una placa de arduino y una protoboard, ademas de los codigos utilizados en la experiencia. Finalmente  
+En el presente reporte, se detalla la metodologia experimental de la experiencia N°2 del laboratorio de topicos, donde se explica la conexión de una placa de arduino y una protoboard, ademas de los codigos utilizados en la experiencia. Finalmente en la seccion de anexos, se reponden unas preguntas propuestas por el profesor.  
 ## Procedimiento experimental 
 La experiencia de laboratorio comienza con una introducción de la experiencia por parte del profesor de laboratorio. 
 
