@@ -12,7 +12,7 @@ Luego de esto se conecta una protoboard a la placa de arduino, y en la protoboar
 Imagen 1.
 
 Luego de esto se programa en la placa arduino el código básico "Blink", este código crea un parpadeo en el LED donde se puede regular el tiempo donde el LED permanece prendido y apagado. El código del programa se puede encontrar en el siguiente link: 
-(link) 
+[Codigo Blink](https://github.com/DiegoFuentes28/Informe-de-laboratorio-/commit/8e753cfa8c11e8b73fb4924ef274eca137c782e4)
 
 Luego de esto al código se ingreso una función "For" en donde mediante un contador se puede variar el tiempo donde el led se enciende y se apaga de manera escalar, es decir se puede variar el tiempo con cada ciclo. En el caso del código creado el tiempo de desfase va aumentado de igual manera cuando el LED esta prendido o apagado. 
 
