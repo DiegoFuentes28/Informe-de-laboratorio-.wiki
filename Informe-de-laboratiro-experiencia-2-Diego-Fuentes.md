@@ -17,8 +17,9 @@ Luego de esto se programa en la placa arduino el código básico "Blink", este c
 Luego de esto al código se ingreso una función "For" en donde mediante un contador se puede variar el tiempo donde el led se enciende y se apaga de manera escalar, es decir se puede variar el tiempo con cada ciclo. En el caso del código creado el tiempo de desfase va aumentado de igual manera cuando el LED esta prendido o apagado. 
 
 El codigo se encuentra en el siguiente link: 
+[Codigo Blink For](https://github.com/DiegoFuentes28/Informe-de-laboratorio-/blob/master/Blink%20con%20FOR)
 
-(link)
+
 
 Finalmente se ingresa un potenciometro en la protoboard utilizando el mismo código en donde la función del dispositivo es variar la intensidad de la luminosidad del LED. El potenciometro es de accionamiento manual. La configuración de la conección se encuentra a continuación.
 
