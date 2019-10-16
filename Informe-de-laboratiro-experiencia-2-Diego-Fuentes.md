@@ -1,7 +1,7 @@
-# Resumen 
+## Resumen 
 
-
-# Procedimiento experimental 
+En el presente reporte, se detalla la metodologia experimental de la experiencia N°2 del laboratorio de topicos, donde se explica la conexión de una placa de arduino y una protoboard, ademas de los codigos utilizados en la experiencia. Finalmente  
+## Procedimiento experimental 
 La experiencia de laboratorio comienza con una introducción de la experiencia por parte del profesor de laboratorio. 
 
 La parte practica de la experiencia comienza conectando una placa de arduino a un computador portátil, en donde se da la configuración inicial a la placa y se selecciona la salida del pc. 
@@ -21,10 +21,19 @@ El codigo se encuentra en el siguiente link:
 
 
 
-Finalmente se ingresa un potenciometro en la protoboard utilizando el mismo código en donde la función del dispositivo es variar la intensidad de la luminosidad del LED. El potenciometro es de accionamiento manual. La configuración de la conección se encuentra a continuación.
+Finalmente se ingresa un potenciometro en la protoboard utilizando el mismo código en donde la función del dispositivo es variar la intensidad de la luminosidad del LED. El potenciometro es de accionamiento manual. La configuración de la conexión se encuentra a continuación.
+
+## Anexos 
+
+¿Que es un led, como funciona?, ¿que es un diodo y cual es la potencia de funcionaiento?. 
+
+Un led es un diodo semiconductor que, cuando recibe tensión, genera luz. Un diodo, a su vez, es una válvula de dos electrodos que permite el paso de la corriente eléctrica en un único sentido. La potencia donde un LED comienza a lucir es aproximadamente 2,5 volts. 
 
 
+Velocidad del reloj del arduino y ¿como funciona el reloj de cuarzo?.
 
+
+El sistema de reloj determina la velocidad de trabajo del microcontrolador. Con 16 MHZ se ejecuta una instrucción en 62,5 nanosegundos (1/16 Mhz), correspondiente a 1 ciclo de máquina. Los relojes a cuarzo inducen corriente a un mineral de cuarzo el cual vibra cada una cantidad de tiempo contante, creando asi la unidad temporal de los relojes. 
 
 
 
