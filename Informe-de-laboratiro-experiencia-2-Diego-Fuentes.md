@@ -23,7 +23,7 @@ El codigo se encuentra en el siguiente link:
 
 Finalmente se ingresa un potenciometro en la protoboard utilizando el mismo código en donde la función del dispositivo es variar la intensidad de la luminosidad del LED. El potenciometro es de accionamiento manual. La configuración de la conexión se encuentra a continuación. 
 
-![Imagen 2.](https://www.facebook.com/photo.php?fbid=10219989201911541&set=a.10209134409028503&type=3&theater)
+![Imagen 2](https://scontent.fscl7-1.fna.fbcdn.net/v/t1.0-9/72613958_10219989201991543_1170826046442831872_n.jpg?_nc_cat=103&_nc_eui2=AeHTxyv7TrlZL43UW_UMTFQAEoibtmVpxwPb4nEQU8d_uJ0CB6Dks1lKzaeoT0oxE5X5TMff9WefG5geUPR5o-4QG-vxCE04k44MUCYubkeAAQ&_nc_oc=AQlO8skGaW3f9hWlXriSWoNjb-apxEl52Wrwcu4_PpKCGAobVMkoM9oGq6zL67KZmWY&_nc_ht=scontent.fscl7-1.fna&oh=8450644cc129480c0280de3429d1543b&oe=5E2D0CD7)
 
 ## Anexos 
 
