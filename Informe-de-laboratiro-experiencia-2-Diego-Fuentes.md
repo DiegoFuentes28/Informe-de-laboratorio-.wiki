@@ -17,7 +17,7 @@ Luego de esto se programa en la placa arduino el código básico "Blink", este c
 Luego de esto al código se ingreso una función "For" en donde mediante un contador se puede variar el tiempo donde el led se enciende y se apaga de manera escalar, es decir se puede variar el tiempo con cada ciclo. En el caso del código creado el tiempo de desfase va aumentado de igual manera cuando el LED esta prendido o apagado. 
 
 El codigo se encuentra en el siguiente link: 
-[Codigo Blink For](https://github.com/DiegoFuentes28/Informe-de-laboratorio-/blob/master/Blink%20con%20FOR)
+[Codigo Blink For](https://github.com/DiegoFuentes28/Informe-de-laboratorio-/commit/9ca84cc7f339ce9c8e6cd6b17977ee42a007c3a0#diff-468bdcdbfc0f52d77d570465a8a843a2)
 
 
 
