@@ -25,6 +25,15 @@ Finalmente se ingresa un potenciometro en la protoboard utilizando el mismo cód
 
 ![Imagen 2](https://scontent.fscl7-1.fna.fbcdn.net/v/t1.0-9/72613958_10219989201991543_1170826046442831872_n.jpg?_nc_cat=103&_nc_eui2=AeHTxyv7TrlZL43UW_UMTFQAEoibtmVpxwPb4nEQU8d_uJ0CB6Dks1lKzaeoT0oxE5X5TMff9WefG5geUPR5o-4QG-vxCE04k44MUCYubkeAAQ&_nc_oc=AQlO8skGaW3f9hWlXriSWoNjb-apxEl52Wrwcu4_PpKCGAobVMkoM9oGq6zL67KZmWY&_nc_ht=scontent.fscl7-1.fna&oh=8450644cc129480c0280de3429d1543b&oe=5E2D0CD7)
 
+Finalmente se muestran los circutos de potencia de las dos configuraciones realizadas:
+
+![Circuito de potencia 1](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/72755548_10220008450952755_4803619482591297536_n.jpg?_nc_cat=111&_nc_oc=AQlzh4n2HX3q1CIPq__7SIKtCEmJvZXEGI7JYhmETHIjJinD1z2mkhhawPyxXKugbk8&_nc_ht=scontent-scl2-1.xx&oh=50319933bb379edb84a51726e54db189&oe=5E2B5E17) 
+
+Circuito de potencia 1.
+
+![Circuito de potencia 2](https://scontent-scl2-1.xx.fbcdn.net/v/t1.0-9/72701651_10220008451952780_158573306419609600_n.jpg?_nc_cat=107&_nc_oc=AQlApf429OHewYHBgxan1GLT5v3K9N-jpuksMjY1Uz74THhtgdVYoJDaMqEiB1XfAyg&_nc_ht=scontent-scl2-1.xx&oh=d89d06a3939d45704c1e29897872f0b1&oe=5E5F989C)
+
+Circuito de potencia 2.
 ## Anexos 
 
 ¿Que es un led, como funciona?, ¿que es un diodo y cual es la potencia de funcionaiento?. 
